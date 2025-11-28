@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto 15</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="flashcard-app">
+            <div class="header">
+                <h1>Tarjetas Flash</h1>
+                <div class="progress-info">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">0% (0 de 0)</span>
+                </div>
+            </div>
+            <div class="flashcard-container">
+                <div class="flashcard" id="flashcard">
+                    <div class="flashcard-inner">
+                        <div class="flashcard-front">
+                            <div class="card-content">
+                                <h3 id="question">Pregunta</h3>
+                                <p class="hint">Haz clic en la tarjeta para ver la respuesta</p>
+                            </div>
+                        </div>
+                        <div class="flashcard-back">
+                            <div class="card-content">
+                                <h3>Respuesta</h3>
+                                <p id="answer">ddddd</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="navigation">
+                <button class="nav-btn" id="prevBtn" disabled>
+                    ← Anterior
+                </button>
+                <button class="nav-btn primary" id="flipBtn">
+                    Mostrar Respuesta
+                </button>
+                <button class="nav-btn" id="nextBtn">
+                    Siguiente →
+                </button>
+            </div>
+
+            <div class="progress-fill" id="progressFill"></div>
+            <span id="cardIndicator">Tarjeta 1 de 4</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
